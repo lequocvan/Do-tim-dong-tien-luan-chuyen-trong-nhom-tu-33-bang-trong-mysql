@@ -1,4 +1,4 @@
-# Do-tim-dong-tien-luan-chuyen-trong-nhom-tu-33-bang-trong-mysql
+# Do-tim-dong-tien-luan-chuyen-trong-nhom-tu-36-bang-trong-mysql
 Câu lệnh nào có thể: Dò tìm dòng tiền luân chuyển lòng vòng trong nhóm từ 36 bảng dữ liệu (ctr, dwt, eft) có cấu trúc giống nhau giữa 36 bảng dữ liệu gồm có: 
 "sogt" ; "tenkh" ; "thoidiem" ; "loaigd" ; "loaitien" ; "sotien" ; "quydoi" ; "kieukh" ; 
 "ngaysinh" ; "noioht" ; "quoctich" ; "diachitt"  ; "lydomucdich" ; "macn" ; "magd" 
